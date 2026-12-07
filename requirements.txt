@@ -1,0 +1,8 @@
+python-telegram-bot
+pyTelegramBotAPI
+requests
+aiohttp
+aiohttp-socks
+aiofiles
+flask
+python-dotenv
